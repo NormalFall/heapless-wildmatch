@@ -7,6 +7,7 @@ description = "A tiny, allocation-free wildcard pattern matcher for no_std Rust.
 license = "MIT"
 readme = "README.md"
 documentation = "https://docs.rs/heapless-wildcard"
+repository = "https://github.com/NormalFall/heapless-wildmatch"
 keywords = ["wildcard", "glob", "no-std", "embedded", "pattern"]
 categories = ["no-std", "text-processing"]
 
