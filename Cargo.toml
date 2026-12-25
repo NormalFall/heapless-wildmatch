@@ -1,0 +1,13 @@
+[package]
+name = "heapless-wildcard"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A tiny, allocation-free wildcard pattern matcher for no_std Rust."
+license = "MIT"
+readme = "README.md"
+documentation = "https://docs.rs/heapless-wildcard"
+keywords = ["wildcard", "glob", "no-std", "embedded", "pattern"]
+categories = ["no-std", "text-processing"]
+
+[dependencies]
